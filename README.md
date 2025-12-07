@@ -25,11 +25,11 @@ Système complet de correction automatique d'examens avec IA, incluant :
 ## 👥 Comptes de Test
 
 ### Professeurs
-- **Email:** nasry.ahamadi@esp.sn
-- **Password:** Prof123!
+- **Email:** ahamadinasry@gmail.com
+- **Password:** passer
 
-- **Email:** mbaye.samb@esp.sn
-- **Password:** Prof123!
+- **Email:** zenerbounguele@gmail.com
+- **Password:** passer
 
 ### Admin (à créer)
 ```bash
@@ -112,7 +112,7 @@ exam-grading-system/
 - **Backend:** Flask, SQLAlchemy, Flask-JWT-Extended
 - **Frontend:** Vanilla JavaScript, CSS3
 - **IA:** Anthropic Claude Sonnet 4
-- **Base de données:** SQLite
+- **Base de données:** SQLite, PostgreSQL 
 - **Authentification:** JWT + Bcrypt
 
 ## 🆕 Nouveautés de cette Version
