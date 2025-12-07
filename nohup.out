@@ -1,0 +1,33 @@
+nohup: les entrées sont ignorées
+✅ Base de données initialisée avec détection de doublons et emails
+✅ Base de données initialisée
+
+============================================================
+🎓 SYSTÈME DE NOTATION AVANCÉ - VERSION COMPLÈTE
+============================================================
+
+📱 URLs:
+ Landing Page: http://localhost:5000
+ Application: http://localhost:5000/app
+
+💡 Fonctionnalités:
+ ✅ Authentification multi-rôles
+ ✅ CRUD Maquette pédagogique COMPLET
+ ✅ CRUD Utilisateurs (Admin)
+ ✅ Upload et création de sujets
+ ✅ Correction de copies unique et en lot
+ ✅ Gestion des réclamations
+ ✅ Statistiques détaillées
+
+🔐 Créer un admin: python create_admin.py
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.143:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 102-123-338
